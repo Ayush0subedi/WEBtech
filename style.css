@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* navigation Bar */
+
+#navbar {
+    height: 80px;
+    width: 100%;
+    background-color: burlywood;
+    text-align: center;
+}
+
+#navbar a {
+    background-color:blanchedalmond;
+    color: #F5D58B;
+    text-decoration: none;
+    font-size: 32px;
+    display: inline-block;
+    margin-left: 50px;
+    padding: 20px;
+    transition: 0.5s ease;
+}
+
+#navbar a:hover {
+    color: #0B122B;
+    background-color: #F5B942;
+}
+
+
+/* slider */
+
+#slider {
+    height: 450px;
+    width: 100%;
+    background-color: #e5e3e3;
+    display: flex;
+}
+
+#left {
+    width: 60%;
+    height: 100%;
+    background-color: #000000;
+}
+
+#right {
+    width: 40%;
+    height: 100%;
+}
+
+#image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+#top {
+    width: 100%;
+    height: 50%;
+    display: flex;
+}
+
+#top1 {
+    width: 50%;
+    height: 100%;
+    background-color: #1F150C;
+}
+
+#top2 {
+    width: 50%;
+    height: 100%;
+    background-color: #412D15;
+}
+
+#bottom {
+    background-color: #E1DCC9;
+    width: 100%;
+    height: 50%;
+}
+
+
+/* login form */
+
+form {
+    background-color: #465b75;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 30px;
+    width: 370px;
+    margin: 40px auto;
+}
+
+h2 {
+    font-size: 50px;
+    color: black;
+    text-align: center;
+    margin: 30px 0 25px;
+}
+
+form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 7px;
+    color: black;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid gray;
+    border-radius: 7px;
+    outline: none;
+}
+
+input:focus {
+    border: 2px solid rgb(137, 95, 185);
+}
+
+button {
+    background-color: rgb(137, 95, 185);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.6s;
+}
+
+button:hover {
+    background-color: crimson;
+}
+/*login*/
+p {
+    font-size: 16px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+form a {
+    color: rgb(100, 50, 150);
+    text-decoration: none;
+}
+
+form a:hover {
+    text-decoration: underline;
+}
+
+p a {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/*profile8*/
+
+
+.profile-card {
+    width: 490px;
+    height: 217px;
+    background-color: blueviolet;
+    margin: 40px auto;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.profile-form {
+    width: 225px;
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: none;
+}
+
+.profile-form label {
+    display: block;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.profile-form input {
+    width: 225px;
+    height: 42px;
+    padding: 8px;
+    margin: 0 0 13px;
+    background-color: burlywood;
+    color: white;
+    border: 1px solid #454545;
+    border-radius: 0;
+}
+
+.profile-photo {
+    width: 127px;
+    height: 127px;
+    background-color: #444;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-head {
+    width: 53px;
+    height: 53px;
+    background-color: white;
+    border-radius: 50%;
+    margin-bottom: 5px;
+}
+
+.profile-body {
+    width: 84px;
+    height: 40px;
+    background-color: white;
+    border-radius: 50% 50% 0 0;
+}
